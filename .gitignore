@@ -1,0 +1,7 @@
+venv
+db.sqlite3
+README.md
+requirements.txt
+first_project/__pycache__
+app/__pycache__
+app/migrations
